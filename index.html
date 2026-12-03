@@ -1,129 +1,319 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <meta name="Description" content="Jan Rochalski, JavaScript Developer, Front-End & Back-ends">
+    <title>Jan Rochalski · Senior Frontend Engineer</title>
+    <meta name="description" content="Jan Rochalski, Senior Frontend Engineer. 8+ years building web and mobile products with React, React Native, Next.js and TypeScript in fintech and e-commerce.">
+    <meta name="theme-color" content="#18111d">
+    <link rel="canonical" href="https://jonny22094.github.io/">
 
-    <link rel="stylesheet" href="styles.css" type="text/css"/>
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jonny22094.github.io/">
+    <meta property="og:title" content="Jan Rochalski · Senior Frontend Engineer">
+    <meta property="og:description" content="8+ years building web and mobile products with React, React Native, Next.js and TypeScript in fintech and e-commerce.">
 
-    <title>Jan Rochalski</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318111d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='30' fill='%23a98fd3'%3EJR%3C/text%3E%3C/svg%3E">
+
+    <script>
+      // Inline on purpose: sets the theme before first paint, so there is no flash of the wrong colors.
+      (() => {
+        const root = document.documentElement;
+
+        let theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {
+          // Storage can be blocked (e.g. private mode); fall back to the system preference.
+        }
+
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+
+        root.dataset.theme = theme;
+        root.classList.add('js');
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+    <script src="hero-bg.js" defer></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jan Rochalski",
+        "jobTitle": "Senior Frontend Engineer",
+        "url": "https://jonny22094.github.io/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Białystok", "addressCountry": "PL" },
+        "sameAs": [
+          "https://github.com/jonny22094",
+          "https://www.linkedin.com/in/jan-rochalski-a54804172"
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div class="socialMedia">
-      <a class="socialMedia__item" target="_blank" href="https://github.com/jonny22094" rel="noopener" aria-label="Github profile">
-        <i class="fab fa-github"></i>
-      </a>
-      <a class="socialMedia__item" target="_blank" href="https://www.linkedin.com/in/jan-rochalski-a54804172" rel="noopener" aria-label="LinkedIn profile">
-        <i class="fab fa-linkedin"></i>
-      </a>
-      <a class="socialMedia__item" target="_blank" href="mailto:joonny220@gmail.com" rel="noopener" aria-label="Email">
-        <i class="fas fa-envelope"></i>
-      </a>
-    </div>
-    <section>
-      <article>
-        <h1 class="content__name">Jan Rochalski</h1>
-        <h2 class="content__profession">Front-End & Back-end</h2>
-      </article>
-      <button class="about__button">About me</button>
-    </section>
-    <section>
-      <div class="content">
-        <div class="content__item">
-            <h3 class="label content__label">Skills</h3>
-            <ul class="list">
-              <li class="list__item">
-                  <p class="list__item--name">
-                    Foreign languages:
-                  </p>
-                  <span class="list__item--skills">Polish, English</span>
-              </li>
-              <li class="list__item">
-                  <p class="list__item--name">
-                    Programming languages:
-                  </p>
-                  <span class="list__item--skills">JavaScript, TypeScript, C++</span>
-              </li>
-              <li class="list__item">
-                  <p class="list__item--name">
-                    Technologies:
-                  </p>
-                  <span class="list__item--skills">
-                    React, Mobx & (MST), Redux, Redux-saga, React-Native, Styled-components, Node.js, Express.js, Gatsby, Next.js, Nest.js
-                  </span>
-                </p>
-              </li>
-              <li class="list__item">
-                  <p class="list__item--name">
-                    Tools:
-                  </p>
-                  <span class="list__item--skills">Git, MacOs, Linux, Webpack, CircleCi, SCSS, Electron, GraphQL</span>
-              </li>
-            </ul>
-        </div>
-        <div class="content__item grid--experience">
-            <h3 class="label content__label">Experience</h3>
-            <ul class="list">
-              <li class="list__item">
-                <p class="--between">
-                  <span class="list__item--name">
-                    <a href='https://www.netguru.com/' target="_blank" rel="noopener">netguru</a>
-                  </span>
-                  <span class="list__item--date">aug 2019 - now</span>
-                </p>
-                <p class="list__item--description">
-                  Front-end developer in React.js. Working on projects based on Next.js and Gatsby.
-                </p>
-              </li>
-              <li class="list__item">
-                <p class="--between">
-                  <span class="list__item--name">
-                    <a href='https://eyedea.io/' target="_blank" rel="noopener">eyedea as</a>
-                  </span>
-                  <span class="list__item--date">aug 2018 - aug 2019</span>
-                </p>
-                <p class="list__item--description">
-                  Front-end developer in React.js with (Mobx, Mobx-State-Tree) and Typescript.
-                  I created complex applications using modular approaches and reusable components.
-                  And I've created backends in Node.js with Syncano.
-                </p>
-              </li>
-              <li class="list__item">
-                <p class="--between">
-                  <span class="list__item--name">
-                    <a href='#'>freelancer</a>
-                  </span>
-                  <span class="list__item--date">2016 - 2018</span>
-                </p>
-                <p class="list__item--description">
-                  See my full work history on my
-                  <a href="https://www.linkedin.com/in/jan-rochalski-a54804172" target="_blank" rel="noopener">Linkedin</a> and
-                  <a href="https://github.com/jonny22094" target="_blank" rel="noopener">GitHub</a> profiles.
-                </p>
-              </li>
-            </ul>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav">
+      <div class="wrap nav__inner">
+        <a class="nav__logo" href="#top" aria-label="Jan Rochalski, back to top">JR<span>.</span></a>
+
+        <nav class="nav__links" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav__actions">
+          <a class="icon-btn" href="https://github.com/jonny22094" target="_blank" rel="noopener" aria-label="GitHub profile">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/jan-rochalski-a54804172" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch color theme">
+            <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+          </button>
         </div>
       </div>
-    </section>
-    <script>
-      const aboutButton = document.querySelector('.about__button')
+    </header>
 
-      window.addEventListener('scroll', () => {
-        if(window.scrollY === 0) {
-          aboutButton.className = 'about__button';
-        } else {
-          aboutButton.className = 'about__button hide';
-        }
-      });
+    <main id="main">
+      <section class="hero" id="top">
+        <canvas class="hero__bg" aria-hidden="true"></canvas>
+        <div class="wrap hero__inner">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Senior Frontend Engineer · Web &amp; Mobile</p>
+          <h1 class="hero__name">Jan Rochalski</h1>
+          <p class="hero__lead">
+            I build web and mobile products with <strong>React</strong>, <strong>React Native</strong>,
+            <strong>Next.js</strong> and <strong>TypeScript</strong>. I take ownership of complex problems
+            and deliver them end to end, in fintech and e-commerce.
+          </p>
 
-      aboutButton.addEventListener('click', () => {
-        aboutButton.className = 'about__button hide';
-        document.body.scrollIntoView({block: 'end', behavior: 'smooth'});
-      });
-    </script>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="mailto:joonny220@gmail.com">
+              Get in touch
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <a class="btn" href="#experience">See my work</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap section__grid">
+          <h2 class="section__title">About</h2>
+          <div class="prose reveal">
+            <p class="prose__big">
+              Frontend engineer with 8+ years of commercial experience. I built a React Native banking
+              app at Narvi, owned a chat widget handling millions of conversations daily at Tidio, and
+              designed a backend service that feeds AI features with hundreds of thousands of products a day.
+            </p>
+            <p>
+              I also work across the stack. I have designed and built production backend services in
+              Node.js and NestJS, from data-processing pipelines with Redis Streams to GraphQL APIs,
+              so I am comfortable owning features end to end.
+            </p>
+            <p>
+              I drive AI adoption in my team and work with Claude Code every day: shared AI rules in
+              the repository, and an agentic workflow of plan, agents and review.
+            </p>
+            <p class="prose__meta">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Białystok, Poland · open to remote and hybrid
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="wrap section__grid">
+          <h2 class="section__title">Experience</h2>
+          <ol class="jobs">
+            <li class="job reveal">
+              <div class="job__head">
+                <h3 class="job__company">
+                  <a href="https://narvi.com/" target="_blank" rel="noopener">Narvi Payments</a>
+                  <span class="badge">Now</span>
+                </h3>
+                <p class="job__when">Jul 2025 – Present</p>
+              </div>
+              <p class="job__role">Senior Frontend Developer</p>
+              <p class="job__summary">
+                Business banking platform: customer web and mobile apps, an internal admin and AML
+                compliance panel, and a white-label product for partners. An Nx monorepo with 5 apps
+                and ~240 packages.
+              </p>
+              <ul class="job__points">
+                <li>Built the React Native banking app, including its design system with white-label theming for partners</li>
+                <li>Delivered complex features across payments, cards, onboarding and back-office tools, owning planning, architecture and implementation</li>
+                <li>Set up Playwright end-to-end tests from scratch for the banking app and the back office</li>
+                <li>Led the React Compiler adoption across the monorepo, migrating it library by library</li>
+                <li>Drove AI adoption in the team: shared AI rules in the repository and an AI-assisted workflow with Claude Code</li>
+                <li>Proposed and delivered refactors with AI-assisted workflows, such as moving from global to local error handling and migrating form validation from Yup to Zod</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>React Native</li><li>React</li><li>Next.js</li><li>TypeScript</li><li>Nx</li><li>Playwright</li><li>Zod</li>
+              </ul>
+            </li>
+
+            <li class="job reveal">
+              <div class="job__head">
+                <h3 class="job__company"><a href="https://www.tidio.com/" target="_blank" rel="noopener">Tidio</a></h3>
+                <p class="job__when">Jun 2022 – Feb 2025</p>
+              </div>
+              <p class="job__role">Senior Front-End Developer</p>
+              <p class="job__summary">
+                A large-scale customer service platform for e-commerce: a React dashboard and a React
+                Native mobile app.
+              </p>
+              <ul class="job__points">
+                <li>Owned the embeddable chat widget used by online stores, handling millions of conversations daily, with a focus on reliability and performance</li>
+                <li>Designed and built from scratch a NestJS and Redis Streams backend service that processes hundreds of thousands of products daily and feeds AI features; chose the technology and owned it end to end</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>React</li><li>React Native</li><li>NestJS</li><li>Redis Streams</li>
+              </ul>
+            </li>
+
+            <li class="job reveal">
+              <div class="job__head">
+                <h3 class="job__company"><a href="https://www.bsgroup.eu/" target="_blank" rel="noopener">Better Software Group</a></h3>
+                <p class="job__when">Aug 2021 – Jun 2022</p>
+              </div>
+              <p class="job__role">Senior Front-End Developer</p>
+              <ul class="job__points">
+                <li>Led front-end architecture decisions across client projects in React, React Native and Vue</li>
+                <li>Built video streaming apps for Smart TVs (Tizen, webOS), Android, iOS and web, optimizing playback performance across devices</li>
+                <li>Mentored junior developers through code reviews and pairing</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>React</li><li>React Native</li><li>Vue</li><li>Tizen</li><li>webOS</li>
+              </ul>
+            </li>
+
+            <li class="job reveal">
+              <div class="job__head">
+                <h3 class="job__company"><a href="https://www.netguru.com/" target="_blank" rel="noopener">Netguru</a></h3>
+                <p class="job__when">Aug 2019 – Aug 2021</p>
+              </div>
+              <p class="job__role">Front-End Developer</p>
+              <ul class="job__points">
+                <li>Built web applications for international clients with TypeScript, React, Redux, GraphQL and styled-components</li>
+                <li>Worked on the backend with NestJS and Prisma</li>
+                <li>Onboarded and mentored new developers and did regular code reviews</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>TypeScript</li><li>React</li><li>Redux</li><li>GraphQL</li><li>NestJS</li><li>Prisma</li>
+              </ul>
+            </li>
+
+            <li class="job reveal">
+              <div class="job__head">
+                <h3 class="job__company">Eyedea AS</h3>
+                <p class="job__when">Aug 2018 – Aug 2019</p>
+              </div>
+              <p class="job__role">Front-End Developer</p>
+              <ul class="job__points">
+                <li>Built modular React applications with TypeScript and MobX-State-Tree, along with Node.js backends</li>
+                <li>Contributed to Syncano, a framework for building backends from reusable components</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>React</li><li>TypeScript</li><li>MobX-State-Tree</li><li>Node.js</li>
+              </ul>
+            </li>
+
+            <li class="job reveal">
+              <div class="job__head">
+                <h3 class="job__company">Freelance</h3>
+                <p class="job__when">2016 – 2018</p>
+              </div>
+              <p class="job__summary">
+                See my full work history on
+                <a class="link" href="https://www.linkedin.com/in/jan-rochalski-a54804172" target="_blank" rel="noopener">LinkedIn</a>
+                and
+                <a class="link" href="https://github.com/jonny22094" target="_blank" rel="noopener">GitHub</a>.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="wrap section__grid">
+          <h2 class="section__title">Skills</h2>
+          <div class="skills">
+            <div class="skill reveal">
+              <h3 class="skill__name">Frontend</h3>
+              <ul class="tags tags--lg">
+                <li>TypeScript</li><li>React</li><li>React Native</li><li>Next.js</li><li>Expo</li><li>TanStack Query</li><li>Redux</li><li>MobX</li><li>React Hook Form</li><li>Zod</li><li>Context API</li><li>useReducer / state machines</li><li>Tailwind CSS</li>
+              </ul>
+            </div>
+            <div class="skill reveal">
+              <h3 class="skill__name">Backend</h3>
+              <ul class="tags tags--lg">
+                <li>Node.js</li><li>NestJS</li><li>Express</li><li>GraphQL</li><li>REST</li><li>Prisma</li><li>Redis (Streams)</li><li>WebSockets</li><li>SQL</li>
+              </ul>
+            </div>
+            <div class="skill reveal">
+              <h3 class="skill__name">AI-assisted development</h3>
+              <ul class="tags tags--lg">
+                <li>Claude Code</li><li>Agentic workflows: plan → agents → review</li><li>Shared AI rules for teams</li><li>AI-assisted refactoring</li>
+              </ul>
+            </div>
+            <div class="skill reveal">
+              <h3 class="skill__name">Testing &amp; tooling</h3>
+              <ul class="tags tags--lg">
+                <li>Playwright</li><li>Vitest</li><li>Storybook</li><li>Nx</li><li>Turborepo</li><li>pnpm</li><li>Oxlint</li><li>Vite</li><li>Webpack</li><li>Docker</li><li>GitLab CI</li><li>CircleCI</li><li>GitHub Actions</li>
+              </ul>
+            </div>
+            <div class="skill reveal">
+              <h3 class="skill__name">Languages</h3>
+              <ul class="tags tags--lg">
+                <li>Polish (native)</li><li>English (C1)</li>
+              </ul>
+            </div>
+            <div class="skill reveal">
+              <h3 class="skill__name">Off the clock</h3>
+              <ul class="tags tags--lg">
+                <li>ECU tuning &amp; engine building</li><li>Drifting</li><li>Snowboarding</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="wrap">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Contact</p>
+          <h2 class="contact__title reveal">Let’s build something&nbsp;together.</h2>
+          <a class="contact__mail reveal" href="mailto:joonny220@gmail.com">
+            joonny220@gmail.com
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <div class="contact__links">
+            <a class="btn" href="https://www.linkedin.com/in/jan-rochalski-a54804172" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/jonny22094" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <span>Jan Rochalski</span>
+        <span>Białystok, Poland</span>
+      </div>
+    </footer>
+
   </body>
 </html>
