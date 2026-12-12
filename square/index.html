@@ -1,0 +1,222 @@
+<!doctype html>
+<!--
+  Square: Number Puzzle - landing page for ads.
+
+  APP STORE LINK: it appears exactly ONCE in this file, on the line right
+  below the "STORE-LINK" comment in <body>. To use a campaign link, replace
+  that one href. The button and the gameplay image both sit inside that link.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Square: Number Puzzle</title>
+    <meta
+      name="description"
+      content="Make a line equal and it's gone. A number puzzle with one rule: 70 levels in 7 chapters, plus a Survival mode. Free on iPhone."
+    />
+    <meta name="theme-color" content="#1C1B19" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-itunes-app" content="app-id=6834443310" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Square: Number Puzzle" />
+    <meta
+      property="og:description"
+      content="Make a line equal and it's gone. A number puzzle with one rule. Free on iPhone."
+    />
+    <meta property="og:image" content="icon.png" />
+    <link rel="icon" type="image/png" href="icon.png" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <style>
+      :root {
+        --bg: #1c1b19;
+        --text: #f5f1ea;
+        --muted: rgba(245, 241, 234, 0.72);
+        --faint: rgba(245, 241, 234, 0.5);
+        --teal: #1abc9c;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        background: var(--bg);
+        color-scheme: dark;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          -apple-system,
+          BlinkMacSystemFont,
+          'SF Pro Text',
+          'Segoe UI',
+          Roboto,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
+        font-size: 17px;
+        line-height: 1.4;
+        -webkit-font-smoothing: antialiased;
+        text-align: center;
+      }
+      main {
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto;
+        padding: 28px max(24px, env(safe-area-inset-right)) 0
+          max(24px, env(safe-area-inset-left));
+      }
+      .icon {
+        display: block;
+        width: 92px;
+        height: 92px;
+        margin: 0 auto;
+        /* iOS-style rounded square: about 22.4% of the side */
+        border-radius: 22.4%;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      }
+      .name {
+        margin: 14px 0 0;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        color: var(--muted);
+      }
+      h1 {
+        margin: 8px 0 0;
+        font-size: 32px;
+        line-height: 1.12;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+      .lead {
+        margin: 12px 0 0;
+        font-size: 16px;
+        color: var(--muted);
+        text-wrap: pretty;
+      }
+      .store {
+        display: block;
+        margin: 22px 0 0;
+        color: inherit;
+        text-decoration: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 60px;
+        padding: 10px 20px;
+        border-radius: 16px;
+        background: var(--teal);
+        color: var(--bg);
+        font-size: 19px;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        box-shadow: 0 6px 20px rgba(26, 188, 156, 0.28);
+        transition:
+          transform 0.08s ease,
+          filter 0.08s ease;
+      }
+      .store:hover .button {
+        filter: brightness(1.07);
+      }
+      .store:active .button {
+        transform: scale(0.98);
+        filter: brightness(0.94);
+      }
+      .store:focus-visible {
+        outline: none;
+      }
+      .store:focus-visible .button {
+        outline: 3px solid var(--text);
+        outline-offset: 3px;
+      }
+      .shot {
+        display: block;
+        width: 100%;
+        max-width: 310px;
+        height: auto;
+        margin: 26px auto 0;
+        /* matches the rounded corners of the in-game screen card */
+        border-radius: 7.5% / 4.1%;
+        border: 1px solid rgba(245, 241, 234, 0.14);
+        background: #232220;
+      }
+      footer {
+        margin: 30px 0 0;
+        padding: 0 0 max(28px, env(safe-area-inset-bottom));
+        font-size: 13px;
+        color: var(--faint);
+      }
+      footer a {
+        display: inline-block;
+        padding: 10px 6px;
+        color: var(--muted);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      footer p {
+        margin: 0;
+      }
+      @media (max-height: 620px) {
+        main {
+          padding-top: 18px;
+        }
+        .icon {
+          width: 72px;
+          height: 72px;
+        }
+        h1 {
+          font-size: 28px;
+        }
+      }
+      @media (min-width: 700px) {
+        main {
+          padding-top: 56px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .button {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img class="icon" src="icon.png" width="92" height="92" alt="" />
+      <p class="name">Square: Number Puzzle</p>
+      <h1>Make a line equal and it's gone.</h1>
+      <p class="lead">
+        A number puzzle with one rule. 70 levels in 7 chapters, plus a Survival
+        mode with cards, combos and upgrades. Free on iPhone.
+      </p>
+
+      <!-- STORE-LINK: the only App Store URL on the page. Swap this href for a campaign link. -->
+      <a class="store" href="https://apps.apple.com/app/id6834443310">
+        <span class="button">Download on the App Store</span>
+        <img
+          class="shot"
+          src="gameplay.jpg"
+          width="662"
+          height="1206"
+          alt="Square gameplay: a Survival mode board with numbered tiles and cards"
+        />
+      </a>
+
+      <footer>
+        <p>&copy; 2026 Jan Rochalski</p>
+        <p>
+          <a href="https://gist.github.com/jonny22094/6bf2f8cbf21240c70b60f6d74f4a51ab">Support</a>
+          <a href="https://gist.github.com/jonny22094/d918853aa45f8d0448320381c3326868">Privacy</a>
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
